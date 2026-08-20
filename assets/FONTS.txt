@@ -1,0 +1,3 @@
+Banner letterforms are outlined from:
+- Oxanium (SIL Open Font License 1.1) — https://github.com/sevmeyer/oxanium
+- Share Tech Mono (SIL Open Font License 1.1) — https://fonts.google.com/specimen/Share+Tech+Mono

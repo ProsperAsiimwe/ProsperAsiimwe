@@ -1,8 +1,11 @@
-# Prosper Arineitwe Asiimwe
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <img src="assets/banner-light.svg" alt="Prosper Arineitwe Asiimwe — Applied AI Engineer" width="100%">
+  </picture>
+</div>
 
-Applied AI Engineer. I build LLM-backed product systems: APIs, retrieval, evaluation, and local or cloud inference.
-
-Based in Kampala, Uganda.
+I build LLM-backed product systems: APIs, retrieval, evaluation, and local or cloud inference.
 
 ## What I build
 
